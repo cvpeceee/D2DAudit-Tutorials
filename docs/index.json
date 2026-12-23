@@ -1,0 +1,19 @@
+{
+    "docs":  [
+                 {
+                     "id":  "FEATURES",
+                     "title":  "Features",
+                     "summary":  "Every screen, who can use it, and how it compares with Vanta and Drata."
+                 },
+                 {
+                     "id":  "ARCHITECTURE",
+                     "title":  "Architecture overview",
+                     "summary":  "System context, layers, request flow, multi-tenancy, evidence and integrations."
+                 },
+                 {
+                     "id":  "DATABASE_ARCHITECTURE",
+                     "title":  "Database overview",
+                     "summary":  "Database-per-tenant design, ER diagrams, isolation layers, integrity, backup and encryption."
+                 }
+             ]
+}

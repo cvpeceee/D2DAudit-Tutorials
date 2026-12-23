@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>D2D Audit — Documentation</title>
+    <meta name="description" content="Public overview of the D2D Audit feature set, architecture and data design." />
+    <script src="assets/theme.js"></script>
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="./"><span class="logo">D2D</span> Audit <small>Tutorials</small></a>
+      <nav>
+        <a href="./">Video</a>
+        <a href="walkthrough.html">Step-by-step</a>
+        <a href="security.html">Security</a>
+        <a href="docs.html" aria-current="page">Docs</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">Light mode</button>
+        <a class="cta" href="https://d2d-audit-web.onrender.com/" target="_blank" rel="noopener">Open live demo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Documentation</h1>
+        <p class="lede">Public overviews of what D2D Audit does and how it is built. Excerpts are published from the product documentation with example data only.</p>
+      </section>
+
+      <section class="doc-layout">
+        <nav class="doc-nav" id="doc-nav" aria-label="Documents"></nav>
+        <article class="doc" id="doc" aria-live="polite">Loading…</article>
+      </section>
+    </main>
+
+    <footer><span>Diagrams are rendered with Mermaid; Markdown with marked (both loaded from jsDelivr).</span></footer>
+
+    <script src="assets/site.js"></script>
+    <script>
+      D2DTutorials.renderDocs();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,358 @@
+{
+  "version": 2,
+  "title": "D2D Audit in 3 minutes",
+  "generatedAt": "2026-11-22T01:02:36Z",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "resolution": "1920x1080",
+  "fps": 30,
+  "totalDurationSeconds": 212.65,
+  "videoFile": "d2d-super-app-tutorial.mp4",
+  "captionsFile": "d2d-super-app-tutorial.vtt",
+  "liveDemo": "https://d2d-audit-web.onrender.com/",
+  "tutorialsSite": "https://cvpeceee.github.io/D2DAudit-Tutorials/",
+  "chapters": [
+    {
+      "number": 1,
+      "id": "welcome",
+      "title": "Audit-ready in minutes",
+      "shortTitle": "Welcome",
+      "summary": "The audit pain, and a dashboard that tracks every framework in one place.",
+      "startTime": 0.0,
+      "route": "/",
+      "endTime": 37.79,
+      "duration": 37.79,
+      "clip": "clips/01-welcome.mp4"
+    },
+    {
+      "number": 2,
+      "id": "controls",
+      "title": "Map once, comply everywhere",
+      "shortTitle": "Controls & evidence",
+      "summary": "One control satisfies many frameworks; tests and tamper-evident evidence keep it proven.",
+      "startTime": 37.79,
+      "route": "/controls",
+      "endTime": 102.5,
+      "duration": 64.71,
+      "clip": "clips/02-controls.mp4"
+    },
+    {
+      "number": 3,
+      "id": "risk",
+      "title": "See risk like an attacker",
+      "shortTitle": "Cloud risk",
+      "summary": "Exposure scanning with ready-to-paste fixes, and attack paths that show what really matters.",
+      "startTime": 102.5,
+      "route": "/exposure",
+      "endTime": 126.53,
+      "duration": 24.03,
+      "clip": "clips/03-risk.mp4"
+    },
+    {
+      "number": 4,
+      "id": "audit",
+      "title": "Audit day, minus the panic",
+      "shortTitle": "Audit day",
+      "summary": "A dedicated auditor portal and an assistant that answers in plain English.",
+      "startTime": 126.53,
+      "route": "/auditor",
+      "endTime": 156.2,
+      "duration": 29.67,
+      "clip": "clips/04-audit.mp4"
+    },
+    {
+      "number": 5,
+      "id": "trust",
+      "title": "Earn trust, faster",
+      "shortTitle": "Trust & governance",
+      "summary": "A public trust center buyers can verify, plus enterprise governance.",
+      "startTime": 156.2,
+      "route": "/trust/harborline",
+      "endTime": 204.29,
+      "duration": 48.09,
+      "clip": "clips/05-trust.mp4"
+    },
+    {
+      "number": 6,
+      "id": "next",
+      "title": "Try it yourself",
+      "shortTitle": "Get started",
+      "summary": "Open the live demo and explore.",
+      "startTime": 204.29,
+      "route": null,
+      "endTime": 212.65,
+      "duration": 8.36,
+      "clip": "clips/06-next.mp4"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Intro",
+      "chapter": "welcome",
+      "route": null,
+      "optional": false,
+      "startTime": 0.0,
+      "endTime": 13.19,
+      "narration": "SOC 2 audit coming up? That usually means weeks of screenshots\u2026 spreadsheets\u2026 and chasing people for proof. What if the evidence just collected itself? Meet D2D Audit."
+    },
+    {
+      "id": "sign-in",
+      "title": "Sign in",
+      "chapter": "welcome",
+      "route": "/login",
+      "optional": false,
+      "startTime": 12.74,
+      "endTime": 18.16,
+      "narration": "Sign in, and your whole compliance program lives on one screen.",
+      "still": "shots/01-sign-in.jpg"
+    },
+    {
+      "id": "dashboard",
+      "title": "Compliance dashboard",
+      "chapter": "welcome",
+      "route": "/",
+      "optional": false,
+      "startTime": 17.71,
+      "endTime": 31.19,
+      "narration": "Thirteen frameworks. SOC 2, ISO, HIPAA, GDPR, even the EU AI Act, each with a live readiness score. And right below, the failing tests that need you today.",
+      "still": "shots/02-dashboard.jpg"
+    },
+    {
+      "id": "onboarding",
+      "title": "Self-serve signup & guided onboarding",
+      "chapter": "welcome",
+      "route": "/onboarding",
+      "optional": true,
+      "startTime": 30.74,
+      "endTime": 38.24,
+      "narration": "Starting fresh? A guided setup picks your frameworks and connects your tools in minutes, not weeks.",
+      "still": "shots/03-onboarding.jpg"
+    },
+    {
+      "id": "controls",
+      "title": "Controls mapped across frameworks",
+      "chapter": "controls",
+      "route": "/controls",
+      "optional": false,
+      "startTime": 37.79,
+      "endTime": 51.23,
+      "narration": "Here's the clever part. Write a control once, and D2D maps it everywhere. This one, MFA, covers requirements in ten frameworks. And automated tests check it around the clock.",
+      "still": "shots/04-controls.jpg"
+    },
+    {
+      "id": "what-if",
+      "title": "Framework what-if analysis",
+      "chapter": "controls",
+      "route": "/frameworks",
+      "optional": false,
+      "startTime": 50.78,
+      "endTime": 61.39,
+      "narration": "Eyeing a new framework? Run a what-if. Pick GDPR: you already cover eighty-two percent. Just two gaps left, and one click adopts them.",
+      "still": "shots/05-what-if.jpg"
+    },
+    {
+      "id": "custom-tests",
+      "title": "Custom tests builder",
+      "chapter": "controls",
+      "route": "/tests",
+      "optional": true,
+      "startTime": 60.94,
+      "endTime": 69.31,
+      "narration": "Need a check that's unique to you? Build a custom test in plain language, and it runs right alongside the built-in ones.",
+      "still": "shots/06-custom-tests.jpg"
+    },
+    {
+      "id": "integrations",
+      "title": "Cloud integrations & evidence collection",
+      "chapter": "controls",
+      "route": "/integrations",
+      "optional": false,
+      "startTime": 68.86,
+      "endTime": 79.53,
+      "narration": "Evidence flows in on its own. Connect AWS, Azure, Google Cloud, GitHub and Microsoft 365, then hit collect.",
+      "still": "shots/07-integrations.jpg"
+    },
+    {
+      "id": "integrations-catalog",
+      "title": "Integrations catalog",
+      "chapter": "controls",
+      "route": "/integrations",
+      "optional": true,
+      "startTime": 79.08,
+      "endTime": 85.81,
+      "narration": "And the integrations catalog keeps growing. Search it, pick a tool, and you're connected.",
+      "still": "shots/08-integrations-catalog.jpg",
+      "issues": [
+        "highlight {\"text\": \"catalog\", \"up\": 1} failed: Locator.wait_for: Timeout 4000ms exceeded."
+      ]
+    },
+    {
+      "id": "device-agent",
+      "title": "Device agent",
+      "chapter": "controls",
+      "route": "/people/computers",
+      "optional": true,
+      "startTime": 85.36,
+      "endTime": 94.21,
+      "narration": "Laptops too. A lightweight device agent reports disk encryption, screen lock and antivirus, automatically.",
+      "still": "shots/09-device-agent.jpg"
+    },
+    {
+      "id": "evidence",
+      "title": "Tamper-evident evidence chain",
+      "chapter": "controls",
+      "route": "/evidence",
+      "optional": false,
+      "startTime": 93.76,
+      "endTime": 102.95,
+      "narration": "Every file gets a fingerprint, chained to the one before it. So nobody can quietly rewrite history. One click checks the entire chain.",
+      "still": "shots/10-evidence.jpg"
+    },
+    {
+      "id": "exposure",
+      "title": "Exposure scanning & fixes",
+      "chapter": "risk",
+      "route": "/exposure",
+      "optional": false,
+      "startTime": 102.5,
+      "endTime": 114.06,
+      "narration": "Now, risk. D2D scans your cloud for open doors, like a database exposed to the internet. Then it hands you the exact fix, ready to paste.",
+      "still": "shots/11-exposure.jpg"
+    },
+    {
+      "id": "attack-paths",
+      "title": "Attack paths",
+      "chapter": "risk",
+      "route": "/attack-paths",
+      "optional": false,
+      "startTime": 113.61,
+      "endTime": 126.98,
+      "narration": "Then it connects the dots. An open port. A leaked secret. A user without MFA. Together, that's a straight line to your crown jewels. Fix one link, and the whole path breaks.",
+      "still": "shots/12-attack-paths.jpg"
+    },
+    {
+      "id": "auditor",
+      "title": "Auditor portal",
+      "chapter": "audit",
+      "route": "/auditor",
+      "optional": false,
+      "startTime": 126.53,
+      "endTime": 137.08,
+      "narration": "When audit day comes, your auditor gets their own portal. Sampling requests, findings, responses, and the full audit package in one click.",
+      "still": "shots/13-auditor.jpg"
+    },
+    {
+      "id": "assistant",
+      "title": "AI assistant",
+      "chapter": "audit",
+      "route": "/",
+      "optional": false,
+      "startTime": 136.63,
+      "endTime": 145.26,
+      "narration": "Got a question? Just ask. The built-in assistant answers in plain English, and shows you exactly where the answer came from.",
+      "still": "shots/14-assistant.jpg"
+    },
+    {
+      "id": "reports",
+      "title": "Reports",
+      "chapter": "audit",
+      "route": "/reports",
+      "optional": true,
+      "startTime": 144.81,
+      "endTime": 150.97,
+      "narration": "Need a board update? Generate a polished report in seconds, not a weekend.",
+      "still": "shots/15-reports.jpg"
+    },
+    {
+      "id": "notifications",
+      "title": "Notifications",
+      "chapter": "audit",
+      "route": "/notifications",
+      "optional": true,
+      "startTime": 150.52,
+      "endTime": 156.65,
+      "narration": "And smart notifications tell the right person the moment something drifts.",
+      "still": "shots/16-notifications.jpg"
+    },
+    {
+      "id": "trust-center",
+      "title": "Public trust center",
+      "chapter": "trust",
+      "route": "/trust/harborline",
+      "optional": false,
+      "startTime": 156.2,
+      "endTime": 165.92,
+      "narration": "Customers want proof too. Your public trust center shows what you're certified for, and anyone can verify the report's fingerprint, right in their browser.",
+      "still": "shots/17-trust-center.jpg"
+    },
+    {
+      "id": "trust-qa",
+      "title": "Trust center Q&A",
+      "chapter": "trust",
+      "route": "/trust/harborline",
+      "optional": false,
+      "startTime": 165.47,
+      "endTime": 171.68,
+      "narration": "Buyers can even ask security questions, and get instant answers from content you've approved.",
+      "still": "shots/18-trust-qa.jpg"
+    },
+    {
+      "id": "vendor-portal",
+      "title": "Vendor portal",
+      "chapter": "trust",
+      "route": "/vendors/portal",
+      "optional": true,
+      "startTime": 171.23,
+      "endTime": 179.34,
+      "narration": "Your vendors get a portal too, so security reviews happen in one place instead of endless email threads.",
+      "still": "shots/19-vendor-portal.jpg",
+      "issues": [
+        "highlight {\"css\": \"h1\"} failed: Locator.wait_for: Timeout 4000ms exceeded."
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Security training",
+      "chapter": "trust",
+      "route": "/training",
+      "optional": true,
+      "startTime": 178.89,
+      "endTime": 186.27,
+      "narration": "Security training is built in, with short lessons and quizzes, and completion tracked for your auditor.",
+      "still": "shots/20-training.jpg"
+    },
+    {
+      "id": "lifecycle",
+      "title": "Workforce lifecycle",
+      "chapter": "trust",
+      "route": "/people/lifecycle",
+      "optional": true,
+      "startTime": 185.82,
+      "endTime": 194.86,
+      "narration": "From day-one onboarding checklists to offboarding access revocation, every workforce transition stays tracked for auditors.",
+      "still": "shots/21-lifecycle.jpg"
+    },
+    {
+      "id": "governance",
+      "title": "Multi-entity governance",
+      "chapter": "trust",
+      "route": "/governance-hub",
+      "optional": false,
+      "startTime": 194.41,
+      "endTime": 204.74,
+      "narration": "Growing fast? Roll up every legal entity, manage privacy and AI governance, and even rewind your posture to any point in time.",
+      "still": "shots/22-governance.jpg"
+    },
+    {
+      "id": "outro",
+      "title": "Try the live demo",
+      "chapter": "next",
+      "route": null,
+      "optional": false,
+      "startTime": 204.29,
+      "endTime": 212.65,
+      "narration": "That's D2D Audit. Less chasing, more proving. Try the live demo today. The link is right below."
+    }
+  ],
+  "skippedScenes": []
+}

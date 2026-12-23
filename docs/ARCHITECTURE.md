@@ -111,13 +111,13 @@ WorkOS is responsible for Google and Microsoft sign-in, enterprise SSO, director
 
 ```mermaid
 flowchart LR
-  call[API call]
+  apicall[API call]
   job[Job row]
   runner[In-process runner or Temporal]
   hub[SignalR /hubs/jobs]
   tray[Jobs tray]
 
-  call --> job
+  apicall --> job
   job --> runner
   runner --> hub
   hub --> tray

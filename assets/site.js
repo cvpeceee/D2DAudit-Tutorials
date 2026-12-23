@@ -177,18 +177,29 @@
             var m = /^([A-Za-z0-9_-]+)\.md(#.*)?$/.exec(a.getAttribute("href"));
             if (m && ids.indexOf(m[1]) >= 0) a.setAttribute("href", "docs.html?doc=" + m[1] + (m[2] || ""));
           });
-          var diagrams = box.querySelectorAll("pre > code.language-mermaid");
+          var diagrams = Array.prototype.slice.call(box.querySelectorAll("pre > code.language-mermaid"));
           if (!diagrams.length) return;
-          diagrams.forEach(function (code) {
-            var pre = code.parentNode;
-            var div = el("pre", { class: "mermaid" });
-            div.textContent = code.textContent;
-            pre.parentNode.replaceChild(div, pre);
-          });
-          return loadScript("https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js").then(function () {
-            window.mermaid.initialize({ startOnLoad: false, theme: "default", securityLevel: "strict" });
-            return window.mermaid.run({ querySelector: ".doc pre.mermaid" });
-          });
+          // Diagrams render one at a time; a diagram that fails to parse stays visible as source.
+          return loadScript("https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js")
+            .then(function () {
+              window.mermaid.initialize({ startOnLoad: false, theme: "default", securityLevel: "strict" });
+              return diagrams.reduce(function (chain, code, i) {
+                return chain.then(function () {
+                  return window.mermaid.render("d2d-diagram-" + i, code.textContent).then(
+                    function (out) {
+                      var fig = el("div", { class: "mermaid" });
+                      fig.innerHTML = out.svg;
+                      code.parentNode.parentNode.replaceChild(fig, code.parentNode);
+                    },
+                    function () {
+                      var stray = document.getElementById("dd2d-diagram-" + i);
+                      if (stray) stray.remove();
+                    }
+                  );
+                });
+              }, Promise.resolve());
+            })
+            .catch(function () {});
         });
       })
       .catch(function (e) {
